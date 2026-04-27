@@ -1,0 +1,26 @@
+{
+  "selector": "createballastsandbouyancy:ballast_block",
+
+  "properties": {
+    "sable:volume": 1.0
+  },
+
+  "overrides": {
+    "level=0":  { "sable:mass": 0.0 },
+    "level=1":  { "sable:mass": 0.6 },
+    "level=2":  { "sable:mass": 1.2 },
+    "level=3":  { "sable:mass": 1.8 },
+    "level=4":  { "sable:mass": 2.4 },
+    "level=5":  { "sable:mass": 3.0 },
+    "level=6":  { "sable:mass": 3.6 },
+    "level=7":  { "sable:mass": 4.2 },
+    "level=8":  { "sable:mass": 4.8 },
+    "level=9":  { "sable:mass": 5.4 },
+    "level=10": { "sable:mass": 6.0 },
+    "level=11": { "sable:mass": 6.6 },
+    "level=12": { "sable:mass": 7.2 },
+    "level=13": { "sable:mass": 7.8 },
+    "level=14": { "sable:mass": 8.4 },
+    "level=15": { "sable:mass": 9.0 }
+  }
+}

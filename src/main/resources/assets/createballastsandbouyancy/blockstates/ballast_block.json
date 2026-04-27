@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "createballastsandbouyancy:block/ballast_block"
+    }
+  }
+}

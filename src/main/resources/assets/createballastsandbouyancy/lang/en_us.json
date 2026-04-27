@@ -1,0 +1,13 @@
+{
+  "itemGroup.ballasts": "Example Mod Tab",
+  "block.ballasts.example_block": "Example Block",
+  "item.ballasts.example_item": "Example Item",
+
+  "ballasts.configuration.title": "Create: Ballasts and Bouyancy Configs",
+  "ballasts.configuration.section.ballasts.common.toml": "Create: Ballasts and Bouyancy Configs",
+  "ballasts.configuration.section.ballasts.common.toml.title": "Create: Ballasts and Bouyancy Configs",
+  "ballasts.configuration.items": "Item List",
+  "ballasts.configuration.logDirtBlock": "Log Dirt Block",
+  "ballasts.configuration.magicNumberIntroduction": "Magic Number Text",
+  "ballasts.configuration.magicNumber": "Magic Number"
+}
