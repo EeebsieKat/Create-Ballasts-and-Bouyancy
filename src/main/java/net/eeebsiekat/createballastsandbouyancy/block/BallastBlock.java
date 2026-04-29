@@ -73,7 +73,26 @@ public class BallastBlock extends BaseEntityBlock {
               super.neighborChanged(state, level, pos, block, fromPos, isMoving);
 
               if (!level.isClientSide && level.getBlockEntity(pos) instanceof BallastBlockEntity be) {
-                     BallastBlockEntity.tick(level, pos, state, be);
+                     BallastBlockEntity.tick(level, pos, level.getBlockState(pos), be);
               }
+       }
+
+       @Override
+       public net.minecraft.world.InteractionResult useWithoutItem(
+               BlockState state, Level level, BlockPos pos,
+               net.minecraft.world.entity.player.Player player,
+               net.minecraft.world.phys.BlockHitResult hit) {
+
+              if (!level.isClientSide) {
+                     if (level.getBlockEntity(pos) instanceof BallastBlockEntity be) {
+                            player.openMenu(new net.minecraft.world.SimpleMenuProvider(
+                                    (id, inv, p) -> new net.eeebsiekat.createballastsandbouyancy.screen.BallastMenu(
+                                            id, inv, be, new net.minecraft.world.inventory.SimpleContainerData(3)),
+                                    net.minecraft.network.chat.Component.translatable(
+                                            "block.createballastsandbouyancy.ballast_block")
+                            ), buf -> buf.writeBlockPos(pos));
+                     }
+              }
+              return net.minecraft.world.InteractionResult.sidedSuccess(level.isClientSide);
        }
 }

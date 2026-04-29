@@ -1,15 +1,15 @@
 package net.eeebsiekat.createballastsandbouyancy;
 
 import net.eeebsiekat.createballastsandbouyancy.block.BallastBlock;
+import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.neoforge.client.event.RegisterColorHandlersEvent;
+import net.neoforged.neoforge.client.event.RegisterMenuScreensEvent;
 
-@EventBusSubscriber(
-        modid = "createballastsandbouyancy",
-        value = net.neoforged.api.distmarker.Dist.CLIENT
-)
+@EventBusSubscriber(modid = "createballastsandbouyancy",  value = Dist.CLIENT)
+
 public class ClientEvents {
 
        @SubscribeEvent
@@ -33,4 +33,9 @@ public class ClientEvents {
 
            }, ModBlocks.BALLAST_BLOCK.get());
     }
+       @SubscribeEvent
+       public static void registerScreens(RegisterMenuScreensEvent event) {
+              event.register(ModMenuTypes.BALLAST_MENU.get(),
+                      net.eeebsiekat.createballastsandbouyancy.screen.BallastScreen::new);
+       }
 }

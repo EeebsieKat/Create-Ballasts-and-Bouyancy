@@ -9,5 +9,6 @@
   "ballasts.configuration.items": "Item List",
   "ballasts.configuration.logDirtBlock": "Log Dirt Block",
   "ballasts.configuration.magicNumberIntroduction": "Magic Number Text",
-  "ballasts.configuration.magicNumber": "Magic Number"
+  "ballasts.configuration.magicNumber": "Magic Number",
+  "block.createballastsandbouyancy.ballast_block": "Redstone Ballast"
 }
